@@ -1,0 +1,13 @@
+<h1>My Digital Clock</h1>
+    <div id="clock"></div>
+
+    <script>
+        function showTime() {
+            let time = new Date();
+            let h = time.getHours();
+            let m = time.getMinutes();
+            let s = time.getSeconds();
+
+            document.getElementById("clock").innerHTML =
+                h + ":" + m + ":" + s;
+        }
